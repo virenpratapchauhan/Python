@@ -20,9 +20,11 @@ screen.title("Basics of Turtle library")
 #setup of window(dimension)
 screen.setup(600,400)
 
-#Our main program will be here
+#Our main program will be hre
+pen.dot(30,"red")#makes an dot of  siize 30 and red colour
 
-
+#hiding our pen
+turtle.hideturtle()
 #closing our library 
 turtle.done()
 #making our window open
